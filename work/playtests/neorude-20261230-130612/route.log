@@ -1,0 +1,340 @@
+Boot start --debug --wait 100 "work/output/Neorude EN 0.1.8.cue"
+Boot act --fast wait:195
+Boot act --fast wait:70
+Boot act --fast wait:45
+Boot act wait:1400
+Boot act start:90 wait:550
+Boot act --fast wait:120
+Training act --fast start:45 wait:180
+Training act --fast wait:135
+Training act --fast wait:140
+Training act --fast wait:77
+Training act --fast wait:53
+Training act wait:1050
+Training act --fast wait:72
+Training act --fast circle:35 wait:68
+Training act --fast wait:43
+Training act circle:55 wait:790
+Training act --fast wait:43
+Training act --fast circle:25 wait:80
+Field menus act start:65 wait:190
+Field menus act start:65 wait:150
+Field menus act triangle:60 wait:350
+Field menus act up:292 circle:60 wait:450
+Field menus act --fast wait:86
+Field menus act right:420 circle:65 wait:130
+Field menus act left:564 circle:60 wait:120
+Field menus act down:230 circle:65 wait:150
+Field menus act down:243 right:570 circle:72 wait:180
+Field menus act down:510 left:1130 circle:70 wait:250
+Field menus act circle:80 wait:500
+Field menus act right:610 circle:70 wait:200
+Field menus act circle:100 wait:350
+Field menus act up:65 right:600 circle:110 wait:200
+Field menus act left:605 circle:80 wait:250
+Field menus act right:592 up:482 circle:70 wait:220
+Field menus act circle:80 wait:200
+Field menus act circle:80 wait:190
+Field menus act down:545 circle:75 wait:150
+Field menus act left:610 circle:65 wait:150
+Field menus act left:600 circle:90 wait:350
+Field menus act --fast wait:87
+Field menus act triangle:75 wait:210
+Field menus act r1:60 wait:350
+Field menus act r1:60 wait:340
+Field menus act r1:60 square:95 wait:440
+Field menus act square:73 wait:540
+Field menus act --fast wait:90
+Field menus act square:76 wait:500
+Field menus act square:70 wait:560
+First encounter save 7
+First encounter act left:335 up:268 circle:65 wait:420
+First encounter act --fast wait:45
+First encounter act circle:65 wait:250
+First encounter act right:180 down:55 circle:60 wait:450
+First encounter act --fast wait:185
+First encounter act right:315 down:100 circle:68 wait:800
+First encounter act up:663 circle:75 wait:780
+First encounter act right:117 up:220 circle:62 wait:980
+First encounter act --fast wait:31
+First encounter act --fast wait:50
+First encounter act --fast circle:25 wait:76
+First encounter act --fast wait:120
+First encounter act --fast wait:160
+First encounter act --fast circle:50 wait:205
+First encounter act right:472 down:891 circle:62 wait:500
+First encounter act --fast wait:140
+First encounter save 8
+First encounter act triangle:72 wait:240
+First encounter act triangle:70 wait:130
+First encounter act cross:65 wait:200
+First encounter load 8
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+First encounter act --fast wait:90
+First encounter act --fast wait:270
+First encounter act --fast wait:185
+First encounter act --fast wait:250
+First encounter act --fast wait:110
+First encounter act wait:1210
+First encounter act --fast circle:40 wait:120
+First encounter save 9
+First encounter act circle:60 wait:750
+First encounter act --fast wait:120
+First encounter act --fast circle:45 wait:190
+First encounter act down:149 circle:60 wait:440
+First encounter act --fast wait:240
+First encounter act --fast circle:42 wait:300
+First encounter act right:190 circle:75 wait:480
+First encounter act up:48 circle:70 wait:400
+First encounter act --fast wait:550
+First encounter act --fast wait:900
+First encounter act --fast wait:71
+First encounter load 8
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+First encounter act --fast wait:630
+First encounter load 8
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+First encounter act --fast wait:235
+First encounter stop
+Replay start --debug --wait 100 "work/output/Neorude EN 0.1.9.cue"
+Replay act --fast wait:1500
+Replay act --fast --repeat 2 circle:50 wait:150
+Replay act triangle:70 wait:220 up:278 circle:80 wait:760
+Replay act --fast wait:140
+Replay act down:888 circle:75 wait:160
+Replay act up:440 right:580 circle:70 wait:150
+Replay act circle:75 wait:225
+Replay act left:1310 down:448 circle:70 wait:120
+Replay act wait:440
+Replay act circle:70 wait:90
+Replay act circle:70 wait:125
+Replay stop
+Final replay start --debug --wait 100 "work/output/Neorude EN 0.1.10.cue"
+Final replay act --fast wait:1540
+Final replay act --fast --repeat 2 circle:40 wait:130
+Final replay act triangle:70 wait:250 up:280 circle:80 wait:1100
+Final replay act --fast wait:125
+Final replay act down:900 circle:70 wait:110
+Final replay act up:450 right:585 circle:65 wait:130
+Final replay act circle:70 left:1300 down:458
+Final replay act circle:70 wait:220
+Final replay act circle:70 right:1280 circle:80 wait:160
+Final replay act up:1100 left:735 circle:75 wait:160
+Final replay act right:440 circle:70 wait:100
+Final replay act right:285 circle:70 wait:100
+Final replay act down:2920 circle:70 wait:95
+Final replay act up:280 circle:60 wait:100
+Final replay act left:240 circle:65 wait:160
+Final replay act left:408 up:2340 circle:65 wait:80
+Final replay act left:450
+Final replay reset
+Final replay act --fast wait:1820
+Final replay act --fast --repeat 5 circle:60 wait:115
+Final replay act left:637 down:470 circle:73 wait:810
+Final replay act up:753 circle:60 wait:640
+Final replay act right:84 up:100 circle:74 wait:990
+Final replay act --fast --repeat 3 circle:46 wait:200
+Final replay shot
+Defeat replay save 7
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Defeat replay act --fast wait:100
+Defeat replay act --fast wait:115
+Defeat replay act --fast wait:190
+Defeat replay act --fast wait:230
+Defeat replay 2 load 7
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Defeat replay 2 act triangle:65 wait:230
+Defeat replay 2 act r1:75 wait:140 triangle:70 wait:130 r1:80 wait:140 triangle:70 wait:130
+Defeat replay 2 act --fast wait:300
+Defeat replay 2 act --fast wait:180
+Combat options load 7
+Combat options act start:80 wait:300
+Combat options act start:75 wait:200 cross:100 wait:220
+Combat options act triangle:70 wait:150 triangle:70 wait:400
+Combat options act r1:80 wait:120 triangle:70 wait:130 triangle:80 wait:120 r1:80 wait:120 triangle:70 wait:130 triangle:80 wait:200
+Combat options act --fast wait:110
+Combat options act --fast wait:62
+Slime victory load 7
+Slime victory act --fast wait:310
+Door save 8
+Door act triangle:90 wait:420
+Door act triangle:80 wait:300 right:340 down:180 circle:70 wait:600
+Door act --fast wait:110
+Stained glass act right:335 up:260 circle:70 wait:700
+Stained glass act left:410 down:160 circle:80 wait:740
+Stained glass act --fast wait:100
+Stained glass act circle:80 wait:320 left:215 down:145 circle:75 wait:800
+Stained glass act --fast wait:170
+Stained glass act circle:70 wait:340
+Stained glass save 9
+Stained glass act right:1050 circle:80 wait:720
+Stained glass act --fast wait:80
+Stained glass act circle:85 wait:360 left:110 down:52 circle:76 wait:680
+Stained glass act --fast wait:120
+Stained glass act --fast wait:120
+Stained glass act circle:80 wait:450
+Stained glass act --fast wait:350
+Stained glass act left:805 up:74 circle:70 wait:520
+Stained glass act --fast wait:100
+Stained glass act circle:80 wait:1250
+Stained glass act --fast --repeat 3 circle:52 wait:120
+Stained glass act --fast wait:140
+Stained glass act --fast wait:450
+Corridor door act circle:70 wait:800
+Corridor door act --fast wait:135
+Corridor door act down:670 right:340 circle:80 wait:780
+Corridor door act --fast wait:90
+Corridor door act square:75 wait:750
+Chest act right:876 up:410 circle:74 wait:600
+Chest act --fast wait:280
+Chest act --fast wait:210
+Chest act square:70 wait:520
+Chest act down:515 circle:75 wait:420
+Chest act --fast wait:140
+Chest act circle:70 wait:850
+Chest act triangle:80 wait:450
+Item controls act left:470 up:670 circle:80 wait:520
+Item controls act --fast wait:115
+Item controls act circle:70 wait:1610
+Item controls act wait:960
+Item controls act circle:70 wait:240 r1:80 wait:200 circle:70 wait:2120
+Item controls act wait:860
+Item controls act circle:70 wait:240 r1:80 wait:200 circle:70 wait:2840
+Item controls act wait:700
+Far doorway act circle:75 wait:220 right:210 up:300 circle:75 wait:340
+Far doorway act left:250 down:500 circle:75 wait:1200
+Far doorway act wait:730
+Far doorway act circle:75 wait:230 square:70 wait:330
+Far doorway act square:75 wait:340
+Far doorway act square:75 wait:310 square:70 wait:320
+Far doorway save 10
+Far doorway act left:184 up:370 circle:75 wait:750
+Far doorway act --fast wait:220
+Statues act --fast wait:105
+Statues act --fast wait:150
+Statues act square:80 wait:460
+Statues act cross:90 wait:420
+Statues act square:80 wait:340 square:80 wait:340
+Statues act down:140 circle:70 wait:640
+Statues act --fast wait:160
+Statues act --fast wait:115
+Statues act --fast circle:45 wait:140
+Statues act circle:70 wait:260 left:870 circle:75 wait:500
+Statues act --fast wait:112
+Statues act --fast wait:110
+Statues act up:630 circle:80 wait:350
+Statues act right:1340 down:570 circle:70 wait:620
+Statues act --fast wait:93
+Statues act --fast wait:140
+Statues act --fast wait:180
+Statues act r1:70 wait:200 circle:80 wait:1820
+Statues act --fast wait:140
+Statues act circle:70 wait:260 left:228 circle:70 wait:430
+Statues act --fast wait:155
+Statues act l1:80 wait:180 circle:70 wait:1820
+Statues act --fast wait:130
+Statues act square:80 wait:430
+Statues act r1:80 wait:180 left:260 circle:70 wait:360
+Statues act --fast wait:175
+Statues act --fast wait:135
+Statues act circle:80 wait:2400
+Statues act wait:1290
+Statues act circle:75 wait:250 square:72 wait:300
+Statues act down:713 circle:80 wait:690
+Statues act --fast wait:150
+Statues act circle:75 wait:740
+Statues act circle:70 wait:1010
+Statues act circle:78 wait:1270
+Statues act square:75 wait:300
+Statues act square:80 wait:290 square:80 wait:290
+Statues act square:80 wait:300
+Lever puzzle act l1:75 wait:250 square:70 wait:300
+Lever puzzle act square:80 wait:260 square:80 wait:260 square:80 wait:260
+Lever puzzle act left:938 up:673 circle:70 wait:370
+Lever puzzle act --fast wait:175
+Lever puzzle act right:1010 circle:75 wait:640
+Lever puzzle act --fast wait:119
+Lever puzzle act left:205 circle:74 wait:650
+Lever puzzle act --fast wait:106
+Lever puzzle save 9
+Lever puzzle act left:202 circle:70 wait:680
+Lever puzzle act --fast wait:105
+Open door act --fast circle:45 wait:110
+Open door act --fast wait:110
+Open door act circle:66 wait:520
+Open door act circle:70 wait:270 right:1200 down:125 circle:70 wait:410
+Open door act --fast wait:150
+Floor seal save 8
+Floor seal act left:770 down:250 circle:75 wait:740
+Floor seal act --fast wait:120
+Floor seal act --fast circle:45 wait:106
+Floor seal act --fast wait:110
+Floor seal act --fast wait:105
+Reunion act --fast wait:180
+Reunion act --fast wait:360
+Reunion act --fast wait:410
+Reunion act --fast wait:130
+Rimtire act --fast wait:310
+Rimtire act --fast wait:430
+Rimtire act --fast wait:650
+Rimtire act --fast wait:470
+Rimtire act --fast wait:590
+Rimtire act --fast wait:500
+Rimtire act --fast wait:810
+Rimtire act --fast wait:140
+After Rimtire act --fast wait:490
+After Rimtire act --fast wait:330
+After Rimtire act --fast wait:420
+After Rimtire act --fast wait:660
+After Rimtire act --fast wait:1300
+After Rimtire act --fast wait:1250
+New ruins save 10
+New ruins act triangle:70 wait:380
+Settings boundary replay act up:286 circle:70 wait:620
+Settings boundary replay act --fast wait:105
+Settings boundary replay act up:204 left:202 circle:74 wait:200
+Settings boundary replay act right:440 circle:70 wait:100 right:285 circle:70 wait:100
+Settings boundary replay act circle:70 wait:200 down:2920 circle:70 wait:220
+Settings boundary replay act up:180 left:180 circle:70 wait:220
+Settings boundary replay act up:1480 right:190
+Settings boundary replay act down:99 circle:74 wait:140
+Settings boundary replay act right:80 circle:90 wait:350
+Settings boundary replay act down:2700 left:300 circle:70 wait:240
+Settings boundary replay act up:230 circle:70 wait:160
+Settings boundary replay act left:560 up:2280 circle:74 wait:220
+Settings boundary replay act down:100 circle:73 wait:180
+Settings boundary replay act down:322 right:105 circle:75 wait:150
+New ruins exploration load 10
+New ruins exploration act down:650 circle:75 wait:710
+New ruins exploration act --fast wait:125
+New ruins exploration act --fast circle:50 wait:132
+New ruins exploration act right:375 up:765 circle:70 wait:620
+New ruins exploration act --fast wait:200
+New ruins exploration act --fast wait:210
+New ruins exploration act --fast wait:500
+New ruins exploration act --fast wait:350
+New ruins exploration act right:143 down:294 circle:76 wait:700
+New ruins exploration act --fast wait:190
+New ruins exploration act left:858 up:100 circle:80 wait:920
+New ruins exploration act square:78 wait:350
+New ruins exploration act square:78 wait:350
+New ruins exploration act square:75 wait:370
+New ruins exploration act right:419 circle:70 wait:870
+New ruins exploration act square:75 wait:200 square:75 wait:200 square:75 wait:220
+New ruins exploration act down:200 circle:70 wait:840
+New ruins exploration act right:414 circle:80 wait:770
+New ruins exploration act wait:830
+New ruins exploration act circle:72 wait:240 triangle:76 wait:360
+New ruins exploration act triangle:76 wait:260
+New ruins exploration save 7
+New ruins exploration stop

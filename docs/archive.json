@@ -1,0 +1,427 @@
+{
+ "BADEND/ENDING_B.PAC": {
+  "unparsed": 2
+ },
+ "BADEND/ENDING_C.PAC": {
+  "unparsed": 2
+ },
+ "BADEND/MOJI.PAC": {
+  "tim": 1
+ },
+ "BATTLE/BATTLE00.SPA": {
+  "tim": 108,
+  "type_0": 78,
+  "type_7": 3,
+  "type_3": 5,
+  "type_4": 1
+ },
+ "BATTLE/BATTLE01.SPA": {
+  "tim": 159,
+  "type_0": 242,
+  "type_7": 3,
+  "type_3": 18,
+  "type_4": 1,
+  "unparsed": 7
+ },
+ "BATTLE/BATTLE02.SPA": {
+  "tim": 152,
+  "type_0": 239,
+  "type_7": 3,
+  "type_3": 18,
+  "type_4": 1,
+  "unparsed": 12
+ },
+ "BATTLE/BATTLE03.SPA": {
+  "tim": 176,
+  "type_0": 253,
+  "type_7": 3,
+  "type_3": 19,
+  "type_4": 1,
+  "unparsed": 2
+ },
+ "BATTLE/BATTLE04.SPA": {
+  "tim": 175,
+  "type_0": 252,
+  "type_7": 3,
+  "type_3": 19,
+  "type_4": 1,
+  "unparsed": 7
+ },
+ "BATTLE/BATTLEB1.SPA": {
+  "tim": 143,
+  "type_0": 108,
+  "type_7": 3,
+  "type_3": 7,
+  "type_4": 1
+ },
+ "BATTLE/BATTLEB2.SPA": {
+  "tim": 146,
+  "type_0": 96,
+  "type_7": 3,
+  "type_3": 5,
+  "type_4": 1,
+  "unparsed": 2
+ },
+ "BATTLE/BATTLEB3.SPA": {
+  "tim": 133,
+  "type_0": 70,
+  "type_7": 22,
+  "type_3": 5
+ },
+ "BATTLE/BT_SOUND.SPA": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "CARD/CARD.SPA": {
+  "tim": 8
+ },
+ "DEMO/CONFIG.SPA": {
+  "tim": 39
+ },
+ "DEMO/SCENVIEW.SPA": {
+  "tim": 22
+ },
+ "DEMO/TITLE.SPA": {
+  "type_0": 1,
+  "tim": 29,
+  "unparsed": 1
+ },
+ "DEMO/TITLE0.SPA": {
+  "tim": 13,
+  "unparsed": 1
+ },
+ "DEMO/TITLE1.SPA": {
+  "type_0": 1,
+  "tim": 30
+ },
+ "DEMO/WARNING.SPA": {
+  "unparsed": 1,
+  "tim": 8
+ },
+ "EFFECT/EFFECT1.SPA": {
+  "type_0": 49,
+  "tim": 98,
+  "unparsed": 3,
+  "type_7": 74
+ },
+ "EFFECT/EFFECT2.SPA": {
+  "type_0": 49,
+  "tim": 104,
+  "unparsed": 2,
+  "type_7": 85
+ },
+ "EFFECT/EFFECT3.SPA": {
+  "type_0": 46,
+  "tim": 100,
+  "unparsed": 2,
+  "type_7": 78
+ },
+ "ENDING/ENDING.SPA": {
+  "tim": 8
+ },
+ "ENDING/ENDING_A.SPA": {
+  "tim": 11
+ },
+ "ENDING/ENDING_B.SPA": {
+  "tim": 9
+ },
+ "MAINGAME/AREA0.PAC": {
+  "tim": 53,
+  "unparsed": 1,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 101,
+  "type_3": 4,
+  "type_7": 1
+ },
+ "MAINGAME/AREA1A.PAC": {
+  "tim": 70,
+  "unparsed": 8,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 165,
+  "type_3": 7,
+  "type_7": 1
+ },
+ "MAINGAME/AREA1B.PAC": {
+  "tim": 100,
+  "unparsed": 11,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 206,
+  "type_3": 10,
+  "type_7": 1
+ },
+ "MAINGAME/AREA2A.PAC": {
+  "tim": 68,
+  "unparsed": 17,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 155,
+  "type_3": 4,
+  "type_7": 1
+ },
+ "MAINGAME/AREA2B.PAC": {
+  "tim": 127,
+  "unparsed": 13,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 200,
+  "type_3": 8,
+  "type_7": 1
+ },
+ "MAINGAME/AREA3A.PAC": {
+  "tim": 79,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 158,
+  "type_3": 3,
+  "type_7": 1
+ },
+ "MAINGAME/AREA3AXX.PAC": {
+  "tim": 86,
+  "unparsed": 1
+ },
+ "MAINGAME/AREA3B.PAC": {
+  "tim": 24,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 93,
+  "type_3": 1,
+  "type_7": 1
+ },
+ "MAINGAME/AREA4A.PAC": {
+  "tim": 113,
+  "unparsed": 7,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 212,
+  "type_3": 13,
+  "type_7": 1
+ },
+ "MAINGAME/AREA4B.PAC": {
+  "tim": 62,
+  "unparsed": 3,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 142,
+  "type_3": 8,
+  "type_7": 1
+ },
+ "MAINGAME/AREA5.PAC": {
+  "tim": 5,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 21,
+  "type_7": 1
+ },
+ "MAINGAME/AREAE1.PAC": {
+  "tim": 16,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 13,
+  "type_7": 1
+ },
+ "MAINGAME/AREAE2.PAC": {
+  "tim": 13,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 9,
+  "type_7": 1
+ },
+ "MAINGAME/AREAE3.PAC": {
+  "tim": 39,
+  "unparsed": 2,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 23,
+  "type_7": 1
+ },
+ "MAINGAME/AREAE4.PAC": {
+  "tim": 12,
+  "type_2": 1,
+  "type_4": 1,
+  "type_0": 15,
+  "type_7": 1
+ },
+ "MAINGAME/GAMEBASE.PAC": {
+  "tim": 199,
+  "type_0": 78,
+  "type_3": 6,
+  "unparsed": 4
+ },
+ "SCENE/S_1.PAC": {
+  "tim": 89,
+  "type_0": 113,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 9,
+  "type_4": 1
+ },
+ "SCENE/S_10A.PAC": {
+  "tim": 75,
+  "unparsed": 3,
+  "type_0": 86,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 7,
+  "type_4": 1
+ },
+ "SCENE/S_10B.PAC": {
+  "tim": 90,
+  "unparsed": 5,
+  "type_0": 103,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 6,
+  "type_4": 1
+ },
+ "SCENE/S_10C.PAC": {
+  "tim": 70,
+  "type_0": 68,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 6,
+  "type_4": 1
+ },
+ "SCENE/S_11A.PAC": {
+  "tim": 85,
+  "type_0": 81,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 4,
+  "type_4": 1
+ },
+ "SCENE/S_11B.PAC": {
+  "tim": 37,
+  "unparsed": 3,
+  "type_0": 46,
+  "type_2": 1,
+  "type_3": 1,
+  "type_4": 1
+ },
+ "SCENE/S_11C.PAC": {
+  "tim": 80,
+  "type_0": 67,
+  "type_2": 1,
+  "type_3": 4,
+  "type_4": 2
+ },
+ "SCENE/S_2.PAC": {
+  "tim": 84,
+  "type_0": 113,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 8,
+  "type_4": 1
+ },
+ "SCENE/S_3A.PAC": {
+  "tim": 87,
+  "type_0": 94,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 9,
+  "type_4": 1
+ },
+ "SCENE/S_3B.PAC": {
+  "tim": 105,
+  "type_0": 112,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 9,
+  "type_4": 1
+ },
+ "SCENE/S_4.PAC": {
+  "tim": 89,
+  "type_0": 116,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 10,
+  "type_4": 1
+ },
+ "SCENE/S_5.PAC": {
+  "tim": 89,
+  "type_0": 116,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 8,
+  "type_4": 1
+ },
+ "SCENE/S_6.PAC": {
+  "tim": 105,
+  "unparsed": 2,
+  "type_0": 88,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 9,
+  "type_4": 1
+ },
+ "SCENE/S_7.PAC": {
+  "tim": 70,
+  "type_0": 71,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 5,
+  "type_4": 1
+ },
+ "SCENE/S_7_.PAC": {
+  "tim": 70,
+  "type_0": 71,
+  "type_2": 1,
+  "type_3": 5,
+  "type_4": 1
+ },
+ "SCENE/S_8.PAC": {
+  "tim": 78,
+  "type_0": 107,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 14,
+  "type_4": 1
+ },
+ "SCENE/S_8_.PAC": {
+  "tim": 87,
+  "type_0": 119,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 13,
+  "type_4": 1
+ },
+ "SCENE/S_9.PAC": {
+  "tim": 73,
+  "type_0": 92,
+  "type_2": 1,
+  "kana_candidates": 1,
+  "type_3": 11,
+  "type_4": 1
+ },
+ "SOUND/SND_A1.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "SOUND/SND_A2.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "SOUND/SND_A3.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "SOUND/SND_A4.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "SOUND/SND_FGT.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "SOUND/SND_SCN.PAC": {
+  "type_5": 1,
+  "unparsed": 1
+ },
+ "STARTUP.PAC": {
+  "tim": 2,
+  "type_5": 1,
+  "unparsed": 1
+ }
+}

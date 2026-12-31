@@ -1,0 +1,43 @@
+{
+  "Settings": 0,
+  "Back": 0,
+  "Cursor speed": 0,
+  "Inventory": 0,
+  "Normal": 0,
+  "Defaults": 0,
+  "cue 1 max differing pixels": 0,
+  "cue 1 mean ink brightness range": [
+    241.0,
+    241.8
+  ],
+  "cue 2 max differing pixels": 0,
+  "cue 2 mean ink brightness range": [
+    201.0,
+    201.7
+  ],
+  "cue 3 max differing pixels": 0,
+  "cue 3 mean ink brightness range": [
+    241.2,
+    241.7
+  ],
+  "cue 4 max differing pixels": 0,
+  "cue 4 mean ink brightness range": [
+    240.4,
+    241.3
+  ],
+  "cue 5 max differing pixels": 0,
+  "cue 5 mean ink brightness range": [
+    241.0,
+    241.5
+  ],
+  "cue 6 max differing pixels": 0,
+  "cue 6 mean ink brightness range": [
+    240.9,
+    241.7
+  ],
+  "cue 7 max differing pixels": 0,
+  "cue 7 mean ink brightness range": [
+    241.2,
+    241.8
+  ]
+}

@@ -1,0 +1,394 @@
+{
+ "/BADEND/ENDING_B.PAC": [
+  87813,
+  128284
+ ],
+ "/BADEND/ENDING_C.PAC": [
+  87876,
+  136276
+ ],
+ "/BADEND/MOJI.PAC": [
+  87943,
+  3492
+ ],
+ "/BATTLE/BATTLE00.SPA": [
+  3353,
+  112672
+ ],
+ "/BATTLE/BATTLE01.SPA": [
+  3409,
+  243744
+ ],
+ "/BATTLE/BATTLE02.SPA": [
+  3561,
+  231456
+ ],
+ "/BATTLE/BATTLE03.SPA": [
+  3796,
+  215072
+ ],
+ "/BATTLE/BATTLE04.SPA": [
+  3675,
+  245792
+ ],
+ "/BATTLE/BATTLEB1.SPA": [
+  3937,
+  182304
+ ],
+ "/BATTLE/BATTLEB2.SPA": [
+  4027,
+  176160
+ ],
+ "/BATTLE/BATTLEB3.SPA": [
+  4114,
+  131104
+ ],
+ "/BATTLE/BT_SOUND.SPA": [
+  4211,
+  186400
+ ],
+ "/CARD/CARD.SPA": [
+  87575,
+  14368
+ ],
+ "/DEMO/CONFIG.SPA": [
+  87676,
+  18464
+ ],
+ "/DEMO/SCENVIEW.SPA": [
+  156274,
+  114720
+ ],
+ "/DEMO/TITLE.SPA": [
+  156331,
+  129056
+ ],
+ "/DEMO/TITLE0.SPA": [
+  87604,
+  108576
+ ],
+ "/DEMO/TITLE1.SPA": [
+  87658,
+  34848
+ ],
+ "/DEMO/WARNING.SPA": [
+  87686,
+  79904
+ ],
+ "/EFFECT/EFFECT1.SPA": [
+  3529,
+  63520
+ ],
+ "/EFFECT/EFFECT2.SPA": [
+  3902,
+  69664
+ ],
+ "/EFFECT/EFFECT3.SPA": [
+  4179,
+  63520
+ ],
+ "/ENDING/ENDING.SPA": [
+  87726,
+  63520
+ ],
+ "/ENDING/ENDING_A.SPA": [
+  87758,
+  77856
+ ],
+ "/ENDING/ENDING_B.SPA": [
+  87797,
+  28704
+ ],
+ "/MAINGAME/AREA0.PAC": [
+  1700,
+  118792
+ ],
+ "/MAINGAME/AREA1A.PAC": [
+  1777,
+  206176
+ ],
+ "/MAINGAME/AREA1B.PAC": [
+  1933,
+  235088
+ ],
+ "/MAINGAME/AREA2A.PAC": [
+  2069,
+  168252
+ ],
+ "/MAINGAME/AREA2B.PAC": [
+  2268,
+  259684
+ ],
+ "/MAINGAME/AREA3A.PAC": [
+  2429,
+  176472
+ ],
+ "/MAINGAME/AREA3AXX.PAC": [
+  2595,
+  73164
+ ],
+ "/MAINGAME/AREA3B.PAC": [
+  2631,
+  109672
+ ],
+ "/MAINGAME/AREA4A.PAC": [
+  2708,
+  210620
+ ],
+ "/MAINGAME/AREA4B.PAC": [
+  2964,
+  164904
+ ],
+ "/MAINGAME/AREA5.PAC": [
+  3167,
+  62008
+ ],
+ "/MAINGAME/AREAE1.PAC": [
+  2858,
+  52152
+ ],
+ "/MAINGAME/AREAE2.PAC": [
+  2889,
+  29008
+ ],
+ "/MAINGAME/AREAE3.PAC": [
+  2910,
+  95644
+ ],
+ "/MAINGAME/AREAE4.PAC": [
+  3078,
+  43096
+ ],
+ "/MAINGAME/GAMEBASE.PAC": [
+  1635,
+  132936
+ ],
+ "/OVR/AREA0.OVR": [
+  1759,
+  35576
+ ],
+ "/OVR/AREA1A.OVR": [
+  1878,
+  112004
+ ],
+ "/OVR/AREA1B.OVR": [
+  2048,
+  42348
+ ],
+ "/OVR/AREA2A.OVR": [
+  2221,
+  94776
+ ],
+ "/OVR/AREA2B.OVR": [
+  2395,
+  68960
+ ],
+ "/OVR/AREA3A.OVR": [
+  2567,
+  56680
+ ],
+ "/OVR/AREA3B.OVR": [
+  2685,
+  45908
+ ],
+ "/OVR/AREA4A.OVR": [
+  2811,
+  94956
+ ],
+ "/OVR/AREA4B.OVR": [
+  3045,
+  65572
+ ],
+ "/OVR/AREA5.OVR": [
+  3198,
+  13172
+ ],
+ "/OVR/AREAE1.OVR": [
+  2884,
+  9892
+ ],
+ "/OVR/AREAE2.OVR": [
+  2904,
+  11808
+ ],
+ "/OVR/AREAE3.OVR": [
+  2957,
+  13964
+ ],
+ "/OVR/AREAE4.OVR": [
+  3161,
+  12164
+ ],
+ "/OVR/BATTLE.OVR": [
+  3205,
+  302664
+ ],
+ "/OVR/DEMO.OVR": [
+  87583,
+  41220
+ ],
+ "/OVR/MOVIE.OVR": [
+  145673,
+  303608
+ ],
+ "/OVR/SCENE.OVR": [
+  86313,
+  40576
+ ],
+ "/PAD/3MINUTE.MIZ": [
+  156396,
+  31457280
+ ],
+ "/SCENE/S_1.PAC": [
+  86333,
+  156400
+ ],
+ "/SCENE/S_10A.PAC": [
+  86834,
+  192320
+ ],
+ "/SCENE/S_10B.PAC": [
+  86928,
+  275208
+ ],
+ "/SCENE/S_10C.PAC": [
+  87151,
+  100552
+ ],
+ "/SCENE/S_11A.PAC": [
+  87201,
+  113536
+ ],
+ "/SCENE/S_11B.PAC": [
+  87257,
+  95536
+ ],
+ "/SCENE/S_11C.PAC": [
+  87304,
+  96072
+ ],
+ "/SCENE/S_2.PAC": [
+  86454,
+  155668
+ ],
+ "/SCENE/S_3A.PAC": [
+  86531,
+  119400
+ ],
+ "/SCENE/S_3B.PAC": [
+  86590,
+  134496
+ ],
+ "/SCENE/S_4.PAC": [
+  86111,
+  148224
+ ],
+ "/SCENE/S_5.PAC": [
+  86184,
+  147200
+ ],
+ "/SCENE/S_6.PAC": [
+  86656,
+  148924
+ ],
+ "/SCENE/S_7.PAC": [
+  86781,
+  107196
+ ],
+ "/SCENE/S_7_.PAC": [
+  86729,
+  105236
+ ],
+ "/SCENE/S_8.PAC": [
+  87351,
+  136628
+ ],
+ "/SCENE/S_8_.PAC": [
+  87509,
+  134032
+ ],
+ "/SCENE/S_9.PAC": [
+  86256,
+  115068
+ ],
+ "/SLPS_008.23": [
+  34,
+  729088
+ ],
+ "/SOUND/SND_A1.PAC": [
+  86410,
+  89784
+ ],
+ "/SOUND/SND_A2.PAC": [
+  2152,
+  139864
+ ],
+ "/SOUND/SND_A3.PAC": [
+  2516,
+  103812
+ ],
+ "/SOUND/SND_A4.PAC": [
+  3100,
+  124188
+ ],
+ "/SOUND/SND_FGT.PAC": [
+  87418,
+  186344
+ ],
+ "/SOUND/SND_SCN.PAC": [
+  87063,
+  179176
+ ],
+ "/STARTUP.PAC": [
+  390,
+  141276
+ ],
+ "/STR/NR_OP1A.STR": [
+  146894,
+  6782976
+ ],
+ "/STR/NR_OP1B.STR": [
+  150206,
+  2752512
+ ],
+ "/STR/NR_OP2A.STR": [
+  151550,
+  9674752
+ ],
+ "/STR/TECNO.STR": [
+  145823,
+  2193408
+ ],
+ "/SYSTEM.CNF": [
+  33,
+  69
+ ],
+ "/XDM/BGM2.XDM": [
+  459,
+  2408448
+ ],
+ "/XDM/BGM3.XDM": [
+  4303,
+  62521344
+ ],
+ "/XDM/BGM4.XDM": [
+  34831,
+  46284800
+ ],
+ "/XDM/BGM5.XDM": [
+  57431,
+  58736640
+ ],
+ "/XDM/SCENE_A.XDM": [
+  87945,
+  12353536
+ ],
+ "/XDM/SCENE_B1.XDM": [
+  93977,
+  36175872
+ ],
+ "/XDM/SCENE_B2.XDM": [
+  111641,
+  69697536
+ ]
+}

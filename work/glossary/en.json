@@ -1,0 +1,89 @@
+{
+ "sources": [
+  "https://www.sega.jp/game/detail/neorude/",
+  "https://psxdatacenter.com/games/SLPS-00823.html",
+  "AREA0 item table, remarks ordered Til, Aria, Rufrain in pointer order."
+ ],
+ "characters": {
+  "ティル": [
+   "Til",
+   "Swordsman. Earnest and curious. Male."
+  ],
+  "アリア": [
+   "Aria",
+   "Mage. Direct, attentive to detail. Female."
+  ],
+  "ルーフレイン": [
+   "Rufrain",
+   "Adventurer. Gruff and quick to appraise valuables. Male."
+  ]
+ },
+ "policy": "Use given names. Preserve titles where meaningful. No routine honorific suffixes.",
+ "terms": {
+  "経験値": "EXP",
+  "クリック": "click",
+  "ゴルダ": "golda",
+  "コンフィグ": "Settings",
+  "戻る": "Back",
+  "ニーテン": "Niten",
+  "大陸船": "airship",
+  "音機兵": "sonic soldier",
+  "呪音": "Cursed Sound",
+  "ディアブラス": "Diabras",
+  "星の石": "Star Stone",
+  "水魔": "water fiend",
+  "太陽の像": "Sun Statue",
+  "月の像": "Moon Statue",
+  "大地の理": "Law of Earth",
+  "フォックス": "Fox",
+  "ハイランド湖": "Lake Highland",
+  "騎士ロック": "Rock the knight",
+  "空賊": "sky pirate"
+ },
+ "items": {
+  "部屋の鍵": "Room Key",
+  "妖精の宝物": "Fairy Treasure",
+  "絵本その２": "Picture Book 2",
+  "絵本その１": "Picture Book 1",
+  "宝剣": "Golden Sword",
+  "思い出の写真": "Keepsake Photo",
+  "銅貨": "Copper Coin",
+  "水晶の鍵": "Crystal Key",
+  "ハンマー": "Hammer",
+  "ターンアンデッド": "Turn Undead",
+  "かさ": "Straw Hat",
+  "あぶらあげ": "Aburaage",
+  "こんにゃく": "Konnyaku",
+  "ブルーオーブ": "Blue Orb",
+  "レッドオーブ": "Red Orb",
+  "七つ道具": "Tool Kit",
+  "解錠の呪文書": "Unlock Spell",
+  "右グローブ": "Right Glove",
+  "左グローブ": "Left Glove",
+  "魔杖": "Magic Staff",
+  "大剣": "Greatsword",
+  "リリハーミア": "Liliharmia",
+  "クリスタル": "Crystal",
+  "鉄の棒": "Iron Rod",
+  "フラームの実": "Flam Fruit",
+  "大地のメダル": "Earth Medal",
+  "月のメダル": "Moon Medal",
+  "太陽のメダル": "Sun Medal",
+  "天空のメダル": "Sky Medal",
+  "巻き物": "Scroll"
+ },
+ "speakers": {
+  "ティル": "Til",
+  "ノルンゲスト": "Norngest",
+  "店主": "Merchant",
+  "謎の男": "Stranger",
+  "フリーメル": "Freemel",
+  "？？？": "???",
+  "少女の声": "Girl's Voice",
+  "子分": "Pirate",
+  "アリア": "Aria",
+  "子分たち": "Pirates",
+  "リムファイア": "Rimfire",
+  "ルーフレイン": "Rufrain"
+ }
+}

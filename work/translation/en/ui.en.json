@@ -1,0 +1,12 @@
+{
+ "CONFIG":{
+ "3":"Fast   Slow","5":"Assign OK to a\ncontroller button.",
+ "6":"Cursor boost","7":"Inventory","8":"Switch hero","9":"Change view","10":"Pause","11":"OK","12":"Guide cursor",
+ "13":"Cursor style","14":"Cursor speed","15":"Controls","16":"Defaults","17":"Exit","18":"Battle","23":"Off","24":"Normal",
+ "30":"Prev. icon","31":"Prev. hero","32":"Use skill","33":"Attack","34":"Defend","35":"Flee","36":"Next icon","37":"Next hero"
+ },
+ "TITLE":{"16":"Config","17":"Continue","19":"Start"},
+ "TITLE0":{"0":"Continue","2":"Start"},
+ "TITLE1":{"18":"Music Player","19":"Scene Viewer"},
+ "GAMEBASE":{"279":"Settings","280":"Back","286":"Paused"}
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "screen": "tutorial",
+    "text": "You play the game by clicking.",
+    "x": 136,
+    "y": 106,
+    "width": 248,
+    "ink": 591,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "dialogue",
+    "text": "So you sniffed out my lair!",
+    "x": 136,
+    "y": 178,
+    "width": 328,
+    "ink": 500,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "dialogue",
+    "text": "You must be renowned adventurers!",
+    "x": 136,
+    "y": 194,
+    "width": 328,
+    "ink": 696,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "inventory",
+    "text": "Settings",
+    "x": 244,
+    "y": 63,
+    "width": 68,
+    "ink": 138,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "inventory",
+    "text": "Back",
+    "x": 360,
+    "y": 63,
+    "width": 36,
+    "ink": 71,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "settings",
+    "text": "Cursor speed",
+    "x": 42,
+    "y": 23,
+    "width": 94,
+    "ink": 172,
+    "missing": 0,
+    "extra": 0
+  },
+  {
+    "screen": "settings",
+    "text": "Inventory",
+    "x": 217,
+    "y": 135,
+    "width": 74,
+    "ink": 134,
+    "missing": 0,
+    "extra": 0
+  }
+]

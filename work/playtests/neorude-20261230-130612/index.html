@@ -1,0 +1,524 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playtest · neorude-20261230-130612</title>
+<style>
+body {margin:3vw auto;padding:0 4vw;max-width:1280px;background:#f4f6f9;
+       color:#132238;font:16px/1.5 system-ui;overflow-wrap:anywhere}
+a {color:#145499} main {display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr))}
+article {background:white;padding:1rem;border-radius:12px;border:1px solid #d7dfea}
+article:target {outline:3px solid #11766e} h2 {font-size:1.1rem;margin:.4rem 0}
+img {display:block;width:100%;height:260px;object-fit:contain;background:#101624;border-radius:6px}
+small {color:#435972} p {margin:.4rem 0} nav {margin:1rem 0}
+</style><body><h1>neorude-20261230-130612</h1><p>126 screenshots · Select a frame to open the original.
+<a href="screenshots.json">Screenshot list</a></p>
+<nav id="bugs"><h2>Bug history</h2>
+<p><b>B02</b> &nbsp; <a href="#s13">#13 before</a> → <a href="#s17">#17 before</a> → <a href="#s18">#18 before</a> → <a href="#s19">#19 before</a> → <a href="#s43">#43 verified</a> → <a href="#s44">#44 verified</a> → <a href="#s45">#45 verified</a> → <a href="#s46">#46 verified</a> → <a href="#s51">#51 verified</a> → <a href="#s52">#52 verified</a> → <a href="#s53">#53 verified</a> → <a href="#s54">#54 verified</a></p>
+<p><b>B01</b> &nbsp; <a href="#s35">#35 before</a> → <a href="#s41">#41 before</a> → <a href="#s63">#63 verified</a></p>
+<p><b>B03</b> &nbsp; <a href="#s48">#48 before</a> → <a href="#s49">#49 before</a> → <a href="#s55">#55 verified</a></p>
+</nav>
+<main>
+<article id="s1">
+<small>#1 · Boot</small><h2>Cold boot</h2>
+<a href="screenshots/0001.png"><img loading="lazy" src="screenshots/0001.png" alt="Cold boot"></a>
+<p>Boot &gt; start --debug --wait 100 &quot;work/output/Neorude EN 0.1.8.cue&quot;</p><small>Build 0.1.8</small><p></p></article>
+<article id="s2">
+<small>#2 · Boot</small><h2>Tecno Soft logo</h2>
+<a href="screenshots/0002.png"><img loading="lazy" src="screenshots/0002.png" alt="Tecno Soft logo"></a>
+<p>Boot &gt; act --fast wait:195</p><small>Build 0.1.8</small><p></p></article>
+<article id="s3">
+<small>#3 · Boot</small><h2>Title</h2>
+<a href="screenshots/0003.png"><img loading="lazy" src="screenshots/0003.png" alt="Title"></a>
+<p>Boot &gt; act wait:1400</p><small>Build 0.1.8</small><p></p></article>
+<article id="s4">
+<small>#4 · Boot</small><h2>Airship cinematic</h2>
+<a href="screenshots/0004.png"><img loading="lazy" src="screenshots/0004.png" alt="Airship cinematic"></a>
+<p>Boot &gt; act --fast wait:120</p><small>Build 0.1.8</small><p></p></article>
+<article id="s5">
+<small>#5 · Training</small><h2>Arrival HUD</h2>
+<a href="screenshots/0005.png"><img loading="lazy" src="screenshots/0005.png" alt="Arrival HUD"></a>
+<p>Training &gt; act --fast wait:135</p><small>Build 0.1.8</small><p></p></article>
+<article id="s6">
+<small>#6 · Training</small><h2>Til sees the slime</h2>
+<a href="screenshots/0006.png"><img loading="lazy" src="screenshots/0006.png" alt="Til sees the slime"></a>
+<p>Training &gt; act --fast wait:140</p><small>Build 0.1.8</small><p></p></article>
+<article id="s7">
+<small>#7 · Training</small><h2>Move pointer tutorial</h2>
+<a href="screenshots/0007.png"><img loading="lazy" src="screenshots/0007.png" alt="Move pointer tutorial"></a>
+<p>Training &gt; act wait:1050</p><small>Build 0.1.8</small><p></p></article>
+<article id="s8">
+<small>#8 · Training</small><h2>Pointer reminder</h2>
+<a href="screenshots/0008.png"><img loading="lazy" src="screenshots/0008.png" alt="Pointer reminder"></a>
+<p>Training &gt; act --fast circle:35 wait:68</p><small>Build 0.1.8</small><p></p></article>
+<article id="s9">
+<small>#9 · Training</small><h2>Click definition</h2>
+<a href="screenshots/0009.png"><img loading="lazy" src="screenshots/0009.png" alt="Click definition"></a>
+<p>Training &gt; act --fast wait:43</p><small>Build 0.1.8</small><p></p></article>
+<article id="s10">
+<small>#10 · Training</small><h2>Field unlocked</h2>
+<a href="screenshots/0010.png"><img loading="lazy" src="screenshots/0010.png" alt="Field unlocked"></a>
+<p>Training &gt; act --fast circle:25 wait:80</p><small>Build 0.1.8</small><p></p></article>
+<article id="s11">
+<small>#11 · Field menus</small><h2>Pause</h2>
+<a href="screenshots/0011.png"><img loading="lazy" src="screenshots/0011.png" alt="Pause"></a>
+<p>Field menus &gt; act start:65 wait:190</p><small>Build 0.1.8</small><p></p></article>
+<article id="s12">
+<small>#12 · Field menus</small><h2>Empty inventory</h2>
+<a href="screenshots/0012.png"><img loading="lazy" src="screenshots/0012.png" alt="Empty inventory"></a>
+<p>Field menus &gt; act triangle:60 wait:350</p><small>Build 0.1.8</small><p></p></article>
+<article id="s13">
+<small>#13 · Field menus · <a href="#bugs">B02 before</a></small><h2>Settings defaults</h2>
+<a href="screenshots/0013.png"><img loading="lazy" src="screenshots/0013.png" alt="Settings defaults"></a>
+<p>Field menus &gt; act --fast wait:86</p><small>Build 0.1.8</small><p>Small text on the 32-pixel control label.</p></article>
+<article id="s14">
+<small>#14 · Field menus</small><h2>Sword cursor</h2>
+<a href="screenshots/0014.png"><img loading="lazy" src="screenshots/0014.png" alt="Sword cursor"></a>
+<p>Field menus &gt; act right:420 circle:65 wait:130</p><small>Build 0.1.8</small><p></p></article>
+<article id="s15">
+<small>#15 · Field menus</small><h2>Remap cursor boost</h2>
+<a href="screenshots/0015.png"><img loading="lazy" src="screenshots/0015.png" alt="Remap cursor boost"></a>
+<p>Field menus &gt; act down:230 circle:65 wait:150</p><small>Build 0.1.8</small><p></p></article>
+<article id="s16">
+<small>#16 · Field menus</small><h2>Duplicate actions with OK removed</h2>
+<a href="screenshots/0016.png"><img loading="lazy" src="screenshots/0016.png" alt="Duplicate actions with OK removed"></a>
+<p>Field menus &gt; act down:243 right:570 circle:72 wait:180</p><small>Build 0.1.8</small><p></p></article>
+<article id="s17">
+<small>#17 · Field menus · <a href="#bugs">B02 before</a></small><h2>Battle bindings</h2>
+<a href="screenshots/0017.png"><img loading="lazy" src="screenshots/0017.png" alt="Battle bindings"></a>
+<p>Field menus &gt; act left:605 circle:80 wait:250</p><small>Build 0.1.8</small><p>Small text on the 32-pixel control label.</p></article>
+<article id="s18">
+<small>#18 · Field menus · <a href="#bugs">B02 before</a></small><h2>Attack binding</h2>
+<a href="screenshots/0018.png"><img loading="lazy" src="screenshots/0018.png" alt="Attack binding"></a>
+<p>Field menus &gt; act right:592 up:482 circle:70 wait:220</p><small>Build 0.1.8</small><p>Small text on the 32-pixel control label.</p></article>
+<article id="s19">
+<small>#19 · Field menus · <a href="#bugs">B02 before</a></small><h2>Defend binding</h2>
+<a href="screenshots/0019.png"><img loading="lazy" src="screenshots/0019.png" alt="Defend binding"></a>
+<p>Field menus &gt; act circle:80 wait:200</p><small>Build 0.1.8</small><p>Small text on the 32-pixel control label.</p></article>
+<article id="s20">
+<small>#20 · Field menus</small><h2>Flee binding</h2>
+<a href="screenshots/0020.png"><img loading="lazy" src="screenshots/0020.png" alt="Flee binding"></a>
+<p>Field menus &gt; act circle:80 wait:190</p><small>Build 0.1.8</small><p></p></article>
+<article id="s21">
+<small>#21 · Field menus</small><h2>Aria active</h2>
+<a href="screenshots/0021.png"><img loading="lazy" src="screenshots/0021.png" alt="Aria active"></a>
+<p>Field menus &gt; act r1:60 wait:350</p><small>Build 0.1.8</small><p></p></article>
+<article id="s22">
+<small>#22 · Field menus</small><h2>Rufrain active</h2>
+<a href="screenshots/0022.png"><img loading="lazy" src="screenshots/0022.png" alt="Rufrain active"></a>
+<p>Field menus &gt; act r1:60 wait:340</p><small>Build 0.1.8</small><p></p></article>
+<article id="s23">
+<small>#23 · Field menus</small><h2>Alternate view</h2>
+<a href="screenshots/0023.png"><img loading="lazy" src="screenshots/0023.png" alt="Alternate view"></a>
+<p>Field menus &gt; act r1:60 square:95 wait:440</p><small>Build 0.1.8</small><p></p></article>
+<article id="s24">
+<small>#24 · Field menus</small><h2>Close view</h2>
+<a href="screenshots/0024.png"><img loading="lazy" src="screenshots/0024.png" alt="Close view"></a>
+<p>Field menus &gt; act --fast wait:90</p><small>Build 0.1.8</small><p></p></article>
+<article id="s25">
+<small>#25 · First encounter</small><h2>Slime warning</h2>
+<a href="screenshots/0025.png"><img loading="lazy" src="screenshots/0025.png" alt="Slime warning"></a>
+<p>First encounter &gt; act --fast wait:45</p><small>Build 0.1.8</small><p></p></article>
+<article id="s26">
+<small>#26 · First encounter</small><h2>Interaction marker</h2>
+<a href="screenshots/0026.png"><img loading="lazy" src="screenshots/0026.png" alt="Interaction marker"></a>
+<p>First encounter &gt; act up:663 circle:75 wait:780</p><small>Build 0.1.8</small><p></p></article>
+<article id="s27">
+<small>#27 · First encounter</small><h2>Wall plaque Rule 5</h2>
+<a href="screenshots/0027.png"><img loading="lazy" src="screenshots/0027.png" alt="Wall plaque Rule 5"></a>
+<p>First encounter &gt; act --fast wait:50</p><small>Build 0.1.8</small><p></p></article>
+<article id="s28">
+<small>#28 · First encounter</small><h2>Three-line Rule 5</h2>
+<a href="screenshots/0028.png"><img loading="lazy" src="screenshots/0028.png" alt="Three-line Rule 5"></a>
+<p>First encounter &gt; act --fast wait:160</p><small>Build 0.1.8</small><p></p></article>
+<article id="s29">
+<small>#29 · First encounter</small><h2>Slime battle start</h2>
+<a href="screenshots/0029.png"><img loading="lazy" src="screenshots/0029.png" alt="Slime battle start"></a>
+<p>First encounter &gt; act --fast wait:140</p><small>Build 0.1.8</small><p></p></article>
+<article id="s30">
+<small>#30 · First encounter</small><h2>Aria defend</h2>
+<a href="screenshots/0030.png"><img loading="lazy" src="screenshots/0030.png" alt="Aria defend"></a>
+<p>First encounter &gt; act triangle:72 wait:240</p><small>Build 0.1.8</small><p></p></article>
+<article id="s31">
+<small>#31 · First encounter</small><h2>Aria flee selected</h2>
+<a href="screenshots/0031.png"><img loading="lazy" src="screenshots/0031.png" alt="Aria flee selected"></a>
+<p>First encounter &gt; act triangle:70 wait:130</p><small>Build 0.1.8</small><p></p></article>
+<article id="s32">
+<small>#32 · First encounter</small><h2>Critical HP status</h2>
+<a href="screenshots/0032.png"><img loading="lazy" src="screenshots/0032.png" alt="Critical HP status"></a>
+<p>First encounter &gt; act --fast wait:90</p><small>Build 0.1.8</small><p></p></article>
+<article id="s33">
+<small>#33 · First encounter</small><h2>Two heroes down</h2>
+<a href="screenshots/0033.png"><img loading="lazy" src="screenshots/0033.png" alt="Two heroes down"></a>
+<p>First encounter &gt; act --fast wait:270</p><small>Build 0.1.8</small><p></p></article>
+<article id="s34">
+<small>#34 · First encounter</small><h2>Party defeated</h2>
+<a href="screenshots/0034.png"><img loading="lazy" src="screenshots/0034.png" alt="Party defeated"></a>
+<p>First encounter &gt; act --fast wait:250</p><small>Build 0.1.8</small><p></p></article>
+<article id="s35">
+<small>#35 · First encounter · <a href="#bugs">B01 before</a></small><h2>Defeat text separated apostrophe</h2>
+<a href="screenshots/0035.png"><img loading="lazy" src="screenshots/0035.png" alt="Defeat text separated apostrophe"></a>
+<p>First encounter &gt; act wait:1210</p><small>Build 0.1.8</small><p>Gap after Til before possessive suffix</p></article>
+<article id="s36">
+<small>#36 · First encounter</small><h2>Continue and Start</h2>
+<a href="screenshots/0036.png"><img loading="lazy" src="screenshots/0036.png" alt="Continue and Start"></a>
+<p>First encounter &gt; act --fast circle:40 wait:120</p><small>Build 0.1.8</small><p></p></article>
+<article id="s37">
+<small>#37 · First encounter</small><h2>Continue with empty card</h2>
+<a href="screenshots/0037.png"><img loading="lazy" src="screenshots/0037.png" alt="Continue with empty card"></a>
+<p>First encounter &gt; act --fast wait:120</p><small>Build 0.1.8</small><p></p></article>
+<article id="s38">
+<small>#38 · First encounter</small><h2>Pointer at Start before confirmation</h2>
+<a href="screenshots/0038.png"><img loading="lazy" src="screenshots/0038.png" alt="Pointer at Start before confirmation"></a>
+<p>First encounter &gt; act down:149 circle:60 wait:440</p><small>Build 0.1.8</small><p></p></article>
+<article id="s39">
+<small>#39 · First encounter</small><h2>New game after defeat</h2>
+<a href="screenshots/0039.png"><img loading="lazy" src="screenshots/0039.png" alt="New game after defeat"></a>
+<p>First encounter &gt; act --fast wait:550</p><small>Build 0.1.8</small><p></p></article>
+<article id="s40">
+<small>#40 · First encounter</small><h2>Tutorial after recovery</h2>
+<a href="screenshots/0040.png"><img loading="lazy" src="screenshots/0040.png" alt="Tutorial after recovery"></a>
+<p>First encounter &gt; act --fast wait:71</p><small>Build 0.1.8</small><p></p></article>
+<article id="s41">
+<small>#41 · First encounter · <a href="#bugs">B01 before</a></small><h2>Repeated defeat</h2>
+<a href="screenshots/0041.png"><img loading="lazy" src="screenshots/0041.png" alt="Repeated defeat"></a>
+<p>First encounter &gt; act --fast wait:235</p><small>Build 0.1.8</small><p>Repeated from slot 8</p></article>
+<article id="s42">
+<small>#42 · Replay</small><h2>Fresh tutorial</h2>
+<a href="screenshots/0042.png"><img loading="lazy" src="screenshots/0042.png" alt="Fresh tutorial"></a>
+<p>Replay &gt; act --fast wait:1500</p><small>Build 0.1.9</small><p></p></article>
+<article id="s43">
+<small>#43 · Replay · <a href="#bugs">B02 verified</a></small><h2>Normal label corrected</h2>
+<a href="screenshots/0043.png"><img loading="lazy" src="screenshots/0043.png" alt="Normal label corrected"></a>
+<p>Replay &gt; act --fast wait:140</p><small>Build 0.1.9</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s44">
+<small>#44 · Replay · <a href="#bugs">B02 verified</a></small><h2>Battle label corrected</h2>
+<a href="screenshots/0044.png"><img loading="lazy" src="screenshots/0044.png" alt="Battle label corrected"></a>
+<p>Replay &gt; act down:888 circle:75 wait:160</p><small>Build 0.1.9</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s45">
+<small>#45 · Replay · <a href="#bugs">B02 verified</a></small><h2>Attack label corrected</h2>
+<a href="screenshots/0045.png"><img loading="lazy" src="screenshots/0045.png" alt="Attack label corrected"></a>
+<p>Replay &gt; act up:440 right:580 circle:70 wait:150</p><small>Build 0.1.9</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s46">
+<small>#46 · Replay · <a href="#bugs">B02 verified</a></small><h2>Defend label corrected</h2>
+<a href="screenshots/0046.png"><img loading="lazy" src="screenshots/0046.png" alt="Defend label corrected"></a>
+<p>Replay &gt; act circle:75 wait:225</p><small>Build 0.1.9</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s47">
+<small>#47 · Replay</small><h2>Cannot exit without confirm</h2>
+<a href="screenshots/0047.png"><img loading="lazy" src="screenshots/0047.png" alt="Cannot exit without confirm"></a>
+<p>Replay &gt; act left:1310 down:448 circle:70 wait:120</p><small>Build 0.1.9</small><p></p></article>
+<article id="s48">
+<small>#48 · Replay · <a href="#bugs">B03 before</a></small><h2>Warning over bindings</h2>
+<a href="screenshots/0048.png"><img loading="lazy" src="screenshots/0048.png" alt="Warning over bindings"></a>
+<p>Replay &gt; act wait:440</p><small>Build 0.1.9</small><p>Underlying labels remain visible through confirm warning.</p></article>
+<article id="s49">
+<small>#49 · Replay · <a href="#bugs">B03 before</a></small><h2>Warning reproduced on second EXIT</h2>
+<a href="screenshots/0049.png"><img loading="lazy" src="screenshots/0049.png" alt="Warning reproduced on second EXIT"></a>
+<p>Replay &gt; act circle:70 wait:125</p><small>Build 0.1.9</small><p>Repeated without cheats.</p></article>
+<article id="s50">
+<small>#50 · Final replay</small><h2>Tutorial completion</h2>
+<a href="screenshots/0050.png"><img loading="lazy" src="screenshots/0050.png" alt="Tutorial completion"></a>
+<p>Final replay &gt; act --fast wait:1540</p><small>Build 0.1.10</small><p></p></article>
+<article id="s51">
+<small>#51 · Final replay · <a href="#bugs">B02 verified</a></small><h2>Final Normal</h2>
+<a href="screenshots/0051.png"><img loading="lazy" src="screenshots/0051.png" alt="Final Normal"></a>
+<p>Final replay &gt; act --fast wait:125</p><small>Build 0.1.10</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s52">
+<small>#52 · Final replay · <a href="#bugs">B02 verified</a></small><h2>Final Battle</h2>
+<a href="screenshots/0052.png"><img loading="lazy" src="screenshots/0052.png" alt="Final Battle"></a>
+<p>Final replay &gt; act down:900 circle:70 wait:110</p><small>Build 0.1.10</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s53">
+<small>#53 · Final replay · <a href="#bugs">B02 verified</a></small><h2>Final Attack</h2>
+<a href="screenshots/0053.png"><img loading="lazy" src="screenshots/0053.png" alt="Final Attack"></a>
+<p>Final replay &gt; act up:450 right:585 circle:65 wait:130</p><small>Build 0.1.10</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s54">
+<small>#54 · Final replay · <a href="#bugs">B02 verified</a></small><h2>Final Defend</h2>
+<a href="screenshots/0054.png"><img loading="lazy" src="screenshots/0054.png" alt="Final Defend"></a>
+<p>Final replay &gt; act circle:70 left:1300 down:458</p><small>Build 0.1.10</small><p>Full-height control label, same tile bounds.</p></article>
+<article id="s55">
+<small>#55 · Final replay · <a href="#bugs">B03 verified</a></small><h2>Opaque warning</h2>
+<a href="screenshots/0055.png"><img loading="lazy" src="screenshots/0055.png" alt="Opaque warning"></a>
+<p>Final replay &gt; act circle:70 wait:220</p><small>Build 0.1.10</small><p>Opaque background separates both lines. OK matches the binding name.</p></article>
+<article id="s56">
+<small>#56 · Final replay</small><h2>Default restores OK</h2>
+<a href="screenshots/0056.png"><img loading="lazy" src="screenshots/0056.png" alt="Default restores OK"></a>
+<p>Final replay &gt; act circle:70 right:1280 circle:80 wait:160</p><small>Build 0.1.10</small><p></p></article>
+<article id="s57">
+<small>#57 · Final replay</small><h2>Speed minimum value</h2>
+<a href="screenshots/0057.png"><img loading="lazy" src="screenshots/0057.png" alt="Speed minimum value"></a>
+<p>Final replay &gt; act up:1100 left:735 circle:75 wait:160</p><small>Build 0.1.10</small><p></p></article>
+<article id="s58">
+<small>#58 · Final replay</small><h2>Speed maximum value</h2>
+<a href="screenshots/0058.png"><img loading="lazy" src="screenshots/0058.png" alt="Speed maximum value"></a>
+<p>Final replay &gt; act right:285 circle:70 wait:100</p><small>Build 0.1.10</small><p></p></article>
+<article id="s59">
+<small>#59 · Final replay</small><h2>Speed 5 before fresh replay</h2>
+<a href="screenshots/0059.png"><img loading="lazy" src="screenshots/0059.png" alt="Speed 5 before fresh replay"></a>
+<p>Final replay &gt; act left:450</p><small>Build 0.1.10</small><p></p></article>
+<article id="s60">
+<small>#60 · Final replay</small><h2>Slime battle on 0.1.10</h2>
+<a href="screenshots/0060.png"><img loading="lazy" src="screenshots/0060.png" alt="Slime battle on 0.1.10"></a>
+<p>Final replay &gt; shot</p><small>Build 0.1.10</small><p></p></article>
+<article id="s61">
+<small>#61 · Defeat replay</small><h2>Victory with 60 EXP and one HP each</h2>
+<a href="screenshots/0061.png"><img loading="lazy" src="screenshots/0061.png" alt="Victory with 60 EXP and one HP each"></a>
+<p>Defeat replay &gt; act --fast wait:230</p><small>Build 0.1.10</small><p></p></article>
+<article id="s62">
+<small>#62 · Defeat replay 2</small><h2>All three defending</h2>
+<a href="screenshots/0062.png"><img loading="lazy" src="screenshots/0062.png" alt="All three defending"></a>
+<p>Defeat replay 2 &gt; act r1:75 wait:140 triangle:70 wait:130 r1:80 wait:140 triangle:70 wait:130</p><small>Build 0.1.10</small><p></p></article>
+<article id="s63">
+<small>#63 · Defeat replay 2 · <a href="#bugs">B01 verified</a></small><h2>Corrected defeat line</h2>
+<a href="screenshots/0063.png"><img loading="lazy" src="screenshots/0063.png" alt="Corrected defeat line"></a>
+<p>Defeat replay 2 &gt; act --fast wait:300</p><small>Build 0.1.10</small><p>Fixed-width name cell now ends at a word boundary. No detached possessive.</p></article>
+<article id="s64">
+<small>#64 · Defeat replay 2</small><h2>Title recovery after B01</h2>
+<a href="screenshots/0064.png"><img loading="lazy" src="screenshots/0064.png" alt="Title recovery after B01"></a>
+<p>Defeat replay 2 &gt; act --fast wait:180</p><small>Build 0.1.10</small><p></p></article>
+<article id="s65">
+<small>#65 · Combat options</small><h2>Battle pause with action icons</h2>
+<a href="screenshots/0065.png"><img loading="lazy" src="screenshots/0065.png" alt="Battle pause with action icons"></a>
+<p>Combat options &gt; act start:80 wait:300</p><small>Build 0.1.10</small><p></p></article>
+<article id="s66">
+<small>#66 · Combat options</small><h2>Til selects wing command</h2>
+<a href="screenshots/0066.png"><img loading="lazy" src="screenshots/0066.png" alt="Til selects wing command"></a>
+<p>Combat options &gt; act triangle:70 wait:150 triangle:70 wait:400</p><small>Build 0.1.10</small><p></p></article>
+<article id="s67">
+<small>#67 · Combat options</small><h2>All three fleeing</h2>
+<a href="screenshots/0067.png"><img loading="lazy" src="screenshots/0067.png" alt="All three fleeing"></a>
+<p>Combat options &gt; act r1:80 wait:120 triangle:70 wait:130 triangle:80 wait:120 r1:80 wait:120 triangle:70 wait:130 triangle:80 wait:200</p><small>Build 0.1.10</small><p></p></article>
+<article id="s68">
+<small>#68 · Combat options</small><h2>Escape with zero EXP and slime still present</h2>
+<a href="screenshots/0068.png"><img loading="lazy" src="screenshots/0068.png" alt="Escape with zero EXP and slime still present"></a>
+<p>Combat options &gt; act --fast wait:62</p><small>Build 0.1.10</small><p></p></article>
+<article id="s69">
+<small>#69 · Slime victory</small><h2>Slime cleared unassisted, 60 EXP</h2>
+<a href="screenshots/0069.png"><img loading="lazy" src="screenshots/0069.png" alt="Slime cleared unassisted, 60 EXP"></a>
+<p>Slime victory &gt; act --fast wait:310</p><small>Build 0.1.10</small><p></p></article>
+<article id="s70">
+<small>#70 · Door</small><h2>Inventory after slime</h2>
+<a href="screenshots/0070.png"><img loading="lazy" src="screenshots/0070.png" alt="Inventory after slime"></a>
+<p>Door &gt; act triangle:90 wait:420</p><small>Build 0.1.10</small><p></p></article>
+<article id="s71">
+<small>#71 · Door</small><h2>Stained-glass hall beyond slime</h2>
+<a href="screenshots/0071.png"><img loading="lazy" src="screenshots/0071.png" alt="Stained-glass hall beyond slime"></a>
+<p>Door &gt; act --fast wait:110</p><small>Build 0.1.10</small><p></p></article>
+<article id="s72">
+<small>#72 · Stained glass</small><h2>Til examines the false door</h2>
+<a href="screenshots/0072.png"><img loading="lazy" src="screenshots/0072.png" alt="Til examines the false door"></a>
+<p>Stained glass &gt; act --fast wait:100</p><small>Build 0.1.10</small><p></p></article>
+<article id="s73">
+<small>#73 · Stained glass</small><h2>Plaque warns against touching everything</h2>
+<a href="screenshots/0073.png"><img loading="lazy" src="screenshots/0073.png" alt="Plaque warns against touching everything"></a>
+<p>Stained glass &gt; act --fast wait:170</p><small>Build 0.1.10</small><p></p></article>
+<article id="s74">
+<small>#74 · Stained glass</small><h2>Blue switch knocks Til down</h2>
+<a href="screenshots/0074.png"><img loading="lazy" src="screenshots/0074.png" alt="Blue switch knocks Til down"></a>
+<p>Stained glass &gt; act --fast wait:120</p><small>Build 0.1.10</small><p></p></article>
+<article id="s75">
+<small>#75 · Stained glass</small><h2>Rule 5 in stained-glass hall</h2>
+<a href="screenshots/0075.png"><img loading="lazy" src="screenshots/0075.png" alt="Rule 5 in stained-glass hall"></a>
+<p>Stained glass &gt; act circle:80 wait:1250</p><small>Build 0.1.10</small><p></p></article>
+<article id="s76">
+<small>#76 · Stained glass</small><h2>Second slime encounter</h2>
+<a href="screenshots/0076.png"><img loading="lazy" src="screenshots/0076.png" alt="Second slime encounter"></a>
+<p>Stained glass &gt; act --fast wait:140</p><small>Build 0.1.10</small><p></p></article>
+<article id="s77">
+<small>#77 · Stained glass</small><h2>After second battle, 120 EXP and corridor</h2>
+<a href="screenshots/0077.png"><img loading="lazy" src="screenshots/0077.png" alt="After second battle, 120 EXP and corridor"></a>
+<p>Stained glass &gt; act --fast wait:450</p><small>Build 0.1.10</small><p></p></article>
+<article id="s78">
+<small>#78 · Corridor door</small><h2>View down corridor toward chest</h2>
+<a href="screenshots/0078.png"><img loading="lazy" src="screenshots/0078.png" alt="View down corridor toward chest"></a>
+<p>Corridor door &gt; act square:75 wait:750</p><small>Build 0.1.10</small><p></p></article>
+<article id="s79">
+<small>#79 · Chest</small><h2>First chest, acquired icon and 400 EXP</h2>
+<a href="screenshots/0079.png"><img loading="lazy" src="screenshots/0079.png" alt="First chest, acquired icon and 400 EXP"></a>
+<p>Chest &gt; act --fast wait:140</p><small>Build 0.1.10</small><p></p></article>
+<article id="s80">
+<small>#80 · Chest</small><h2>Inventory with the hat</h2>
+<a href="screenshots/0080.png"><img loading="lazy" src="screenshots/0080.png" alt="Inventory with the hat"></a>
+<p>Chest &gt; act triangle:80 wait:450</p><small>Build 0.1.10</small><p></p></article>
+<article id="s81">
+<small>#81 · Item controls</small><h2>Til examines the rustling item</h2>
+<a href="screenshots/0081.png"><img loading="lazy" src="screenshots/0081.png" alt="Til examines the rustling item"></a>
+<p>Item controls &gt; act wait:960</p><small>Build 0.1.10</small><p></p></article>
+<article id="s82">
+<small>#82 · Item controls</small><h2>Aria examines item</h2>
+<a href="screenshots/0082.png"><img loading="lazy" src="screenshots/0082.png" alt="Aria examines item"></a>
+<p>Item controls &gt; act wait:860</p><small>Build 0.1.10</small><p></p></article>
+<article id="s83">
+<small>#83 · Item controls</small><h2>Rufrain identifies an Eastern hat</h2>
+<a href="screenshots/0083.png"><img loading="lazy" src="screenshots/0083.png" alt="Rufrain identifies an Eastern hat"></a>
+<p>Item controls &gt; act wait:700</p><small>Build 0.1.10</small><p></p></article>
+<article id="s84">
+<small>#84 · Far doorway</small><h2>Empty chest on repeat click</h2>
+<a href="screenshots/0084.png"><img loading="lazy" src="screenshots/0084.png" alt="Empty chest on repeat click"></a>
+<p>Far doorway &gt; act wait:730</p><small>Build 0.1.10</small><p></p></article>
+<article id="s85">
+<small>#85 · Far doorway</small><h2>Rufrain reaches three statues</h2>
+<a href="screenshots/0085.png"><img loading="lazy" src="screenshots/0085.png" alt="Rufrain reaches three statues"></a>
+<p>Far doorway &gt; act --fast wait:220</p><small>Build 0.1.10</small><p></p></article>
+<article id="s86">
+<small>#86 · Statues</small><h2>Portrait switching tutorial</h2>
+<a href="screenshots/0086.png"><img loading="lazy" src="screenshots/0086.png" alt="Portrait switching tutorial"></a>
+<p>Statues &gt; act --fast wait:115</p><small>Build 0.1.10</small><p></p></article>
+<article id="s87">
+<small>#87 · Statues</small><h2>Switch characters prompt</h2>
+<a href="screenshots/0087.png"><img loading="lazy" src="screenshots/0087.png" alt="Switch characters prompt"></a>
+<p>Statues &gt; act --fast circle:45 wait:140</p><small>Build 0.1.10</small><p></p></article>
+<article id="s88">
+<small>#88 · Statues</small><h2>Rufrain tries the six levers</h2>
+<a href="screenshots/0088.png"><img loading="lazy" src="screenshots/0088.png" alt="Rufrain tries the six levers"></a>
+<p>Statues &gt; act --fast wait:112</p><small>Build 0.1.10</small><p></p></article>
+<article id="s89">
+<small>#89 · Statues</small><h2>Portrait click selects Til</h2>
+<a href="screenshots/0089.png"><img loading="lazy" src="screenshots/0089.png" alt="Portrait click selects Til"></a>
+<p>Statues &gt; act up:630 circle:80 wait:350</p><small>Build 0.1.10</small><p></p></article>
+<article id="s90">
+<small>#90 · Statues</small><h2>Til tries same lever</h2>
+<a href="screenshots/0090.png"><img loading="lazy" src="screenshots/0090.png" alt="Til tries same lever"></a>
+<p>Statues &gt; act --fast wait:93</p><small>Build 0.1.10</small><p></p></article>
+<article id="s91">
+<small>#91 · Statues</small><h2>Aria tries same lever</h2>
+<a href="screenshots/0091.png"><img loading="lazy" src="screenshots/0091.png" alt="Aria tries same lever"></a>
+<p>Statues &gt; act r1:70 wait:200 circle:80 wait:1820</p><small>Build 0.1.10</small><p></p></article>
+<article id="s92">
+<small>#92 · Statues</small><h2>Aria notices stiff lever</h2>
+<a href="screenshots/0092.png"><img loading="lazy" src="screenshots/0092.png" alt="Aria notices stiff lever"></a>
+<p>Statues &gt; act --fast wait:140</p><small>Build 0.1.10</small><p></p></article>
+<article id="s93">
+<small>#93 · Statues</small><h2>Aria translates the rune clue</h2>
+<a href="screenshots/0093.png"><img loading="lazy" src="screenshots/0093.png" alt="Aria translates the rune clue"></a>
+<p>Statues &gt; act wait:1290</p><small>Build 0.1.10</small><p></p></article>
+<article id="s94">
+<small>#94 · Statues</small><h2>Statue arm positions, outer two raised</h2>
+<a href="screenshots/0094.png"><img loading="lazy" src="screenshots/0094.png" alt="Statue arm positions, outer two raised"></a>
+<p>Statues &gt; act square:80 wait:300</p><small>Build 0.1.10</small><p></p></article>
+<article id="s95">
+<small>#95 · Lever puzzle</small><h2>Til has lowered levers 3 to 5</h2>
+<a href="screenshots/0095.png"><img loading="lazy" src="screenshots/0095.png" alt="Til has lowered levers 3 to 5"></a>
+<p>Lever puzzle &gt; act --fast wait:106</p><small>Build 0.1.10</small><p></p></article>
+<article id="s96">
+<small>#96 · Lever puzzle</small><h2>Final lever selected</h2>
+<a href="screenshots/0096.png"><img loading="lazy" src="screenshots/0096.png" alt="Final lever selected"></a>
+<p>Lever puzzle &gt; act left:202 circle:70 wait:680</p><small>Build 0.1.10</small><p></p></article>
+<article id="s97">
+<small>#97 · Lever puzzle</small><h2>Door open, Til reaches level 2 at 1,720 EXP</h2>
+<a href="screenshots/0097.png"><img loading="lazy" src="screenshots/0097.png" alt="Door open, Til reaches level 2 at 1,720 EXP"></a>
+<p>Lever puzzle &gt; act --fast wait:105</p><small>Build 0.1.10</small><p></p></article>
+<article id="s98">
+<small>#98 · Open door</small><h2>Level-up tutorial</h2>
+<a href="screenshots/0098.png"><img loading="lazy" src="screenshots/0098.png" alt="Level-up tutorial"></a>
+<p>Open door &gt; act circle:66 wait:520</p><small>Build 0.1.10</small><p></p></article>
+<article id="s99">
+<small>#99 · Open door</small><h2>Solved pattern and open passage</h2>
+<a href="screenshots/0099.png"><img loading="lazy" src="screenshots/0099.png" alt="Solved pattern and open passage"></a>
+<p>Open door &gt; act circle:70 wait:270 right:1200 down:125 circle:70 wait:410</p><small>Build 0.1.10</small><p></p></article>
+<article id="s100">
+<small>#100 · Open door</small><h2>Next chamber, floor seal</h2>
+<a href="screenshots/0100.png"><img loading="lazy" src="screenshots/0100.png" alt="Next chamber, floor seal"></a>
+<p>Open door &gt; act --fast wait:150</p><small>Build 0.1.10</small><p></p></article>
+<article id="s101">
+<small>#101 · Floor seal</small><h2>Blue crystal acquired</h2>
+<a href="screenshots/0101.png"><img loading="lazy" src="screenshots/0101.png" alt="Blue crystal acquired"></a>
+<p>Floor seal &gt; act --fast wait:120</p><small>Build 0.1.10</small><p></p></article>
+<article id="s102">
+<small>#102 · Floor seal</small><h2>Boulder chase</h2>
+<a href="screenshots/0102.png"><img loading="lazy" src="screenshots/0102.png" alt="Boulder chase"></a>
+<p>Floor seal &gt; act --fast circle:45 wait:106</p><small>Build 0.1.10</small><p></p></article>
+<article id="s103">
+<small>#103 · Floor seal</small><h2>Party reunion, full-width subtitle</h2>
+<a href="screenshots/0103.png"><img loading="lazy" src="screenshots/0103.png" alt="Party reunion, full-width subtitle"></a>
+<p>Floor seal &gt; act --fast wait:105</p><small>Build 0.1.10</small><p></p></article>
+<article id="s104">
+<small>#104 · Reunion</small><h2>Two-line cutscene dialogue</h2>
+<a href="screenshots/0104.png"><img loading="lazy" src="screenshots/0104.png" alt="Two-line cutscene dialogue"></a>
+<p>Reunion &gt; act --fast wait:180</p><small>Build 0.1.10</small><p></p></article>
+<article id="s105">
+<small>#105 · Reunion</small><h2>Rimtire name and two-line dialogue</h2>
+<a href="screenshots/0105.png"><img loading="lazy" src="screenshots/0105.png" alt="Rimtire name and two-line dialogue"></a>
+<p>Reunion &gt; act --fast wait:360</p><small>Build 0.1.10</small><p></p></article>
+<article id="s106">
+<small>#106 · Reunion</small><h2>Rimtire battle with flee disabled</h2>
+<a href="screenshots/0106.png"><img loading="lazy" src="screenshots/0106.png" alt="Rimtire battle with flee disabled"></a>
+<p>Reunion &gt; act --fast wait:130</p><small>Build 0.1.10</small><p></p></article>
+<article id="s107">
+<small>#107 · Rimtire</small><h2>Critical HP in locked fight</h2>
+<a href="screenshots/0107.png"><img loading="lazy" src="screenshots/0107.png" alt="Critical HP in locked fight"></a>
+<p>Rimtire &gt; act --fast wait:590</p><small>Build 0.1.10</small><p></p></article>
+<article id="s108">
+<small>#108 · Rimtire</small><h2>Rimtire post-battle cutscene</h2>
+<a href="screenshots/0108.png"><img loading="lazy" src="screenshots/0108.png" alt="Rimtire post-battle cutscene"></a>
+<p>Rimtire &gt; act --fast wait:140</p><small>Build 0.1.10</small><p></p></article>
+<article id="s109">
+<small>#109 · After Rimtire</small><h2>At the counter after the dungeon</h2>
+<a href="screenshots/0109.png"><img loading="lazy" src="screenshots/0109.png" alt="At the counter after the dungeon"></a>
+<p>After Rimtire &gt; act --fast wait:490</p><small>Build 0.1.10</small><p></p></article>
+<article id="s110">
+<small>#110 · After Rimtire</small><h2>Three-line dialogue at counter</h2>
+<a href="screenshots/0110.png"><img loading="lazy" src="screenshots/0110.png" alt="Three-line dialogue at counter"></a>
+<p>After Rimtire &gt; act --fast wait:330</p><small>Build 0.1.10</small><p></p></article>
+<article id="s111">
+<small>#111 · After Rimtire</small><h2>Movie with English speaker subtitle</h2>
+<a href="screenshots/0111.png"><img loading="lazy" src="screenshots/0111.png" alt="Movie with English speaker subtitle"></a>
+<p>After Rimtire &gt; act --fast wait:420</p><small>Build 0.1.10</small><p></p></article>
+<article id="s112">
+<small>#112 · After Rimtire</small><h2>Two-line movie subtitles</h2>
+<a href="screenshots/0112.png"><img loading="lazy" src="screenshots/0112.png" alt="Two-line movie subtitles"></a>
+<p>After Rimtire &gt; act --fast wait:1300</p><small>Build 0.1.10</small><p></p></article>
+<article id="s113">
+<small>#113 · After Rimtire</small><h2>Next ruins, full HP and 1,910 EXP</h2>
+<a href="screenshots/0113.png"><img loading="lazy" src="screenshots/0113.png" alt="Next ruins, full HP and 1,910 EXP"></a>
+<p>After Rimtire &gt; act --fast wait:1250</p><small>Build 0.1.10</small><p></p></article>
+<article id="s114">
+<small>#114 · New ruins</small><h2>Hat retained after movie</h2>
+<a href="screenshots/0114.png"><img loading="lazy" src="screenshots/0114.png" alt="Hat retained after movie"></a>
+<p>New ruins &gt; act triangle:70 wait:380</p><small>Build 0.1.10</small><p></p></article>
+<article id="s115">
+<small>#115 · Settings boundary replay</small><h2>New area Settings, default speed</h2>
+<a href="screenshots/0115.png"><img loading="lazy" src="screenshots/0115.png" alt="New area Settings, default speed"></a>
+<p>Settings boundary replay &gt; act --fast wait:105</p><small>Build 0.1.10</small><p></p></article>
+<article id="s116">
+<small>#116 · Settings boundary replay</small><h2>Speed 5 replay</h2>
+<a href="screenshots/0116.png"><img loading="lazy" src="screenshots/0116.png" alt="Speed 5 replay"></a>
+<p>Settings boundary replay &gt; act right:80 circle:90 wait:350</p><small>Build 0.1.10</small><p></p></article>
+<article id="s117">
+<small>#117 · Settings boundary replay</small><h2>Default leaves cursor speed at 5</h2>
+<a href="screenshots/0117.png"><img loading="lazy" src="screenshots/0117.png" alt="Default leaves cursor speed at 5"></a>
+<p>Settings boundary replay &gt; act up:230 circle:70 wait:160</p><small>Build 0.1.10</small><p></p></article>
+<article id="s118">
+<small>#118 · Settings boundary replay</small><h2>Pointer beyond top edge after holding Up</h2>
+<a href="screenshots/0118.png"><img loading="lazy" src="screenshots/0118.png" alt="Pointer beyond top edge after holding Up"></a>
+<p>Settings boundary replay &gt; act left:560 up:2280 circle:74 wait:220</p><small>Build 0.1.10</small><p></p></article>
+<article id="s119">
+<small>#119 · Settings boundary replay</small><h2>Speed 3 restored by direct selection</h2>
+<a href="screenshots/0119.png"><img loading="lazy" src="screenshots/0119.png" alt="Speed 3 restored by direct selection"></a>
+<p>Settings boundary replay &gt; act down:322 right:105 circle:75 wait:150</p><small>Build 0.1.10</small><p></p></article>
+<article id="s120">
+<small>#120 · New ruins exploration</small><h2>Party assembles in passage</h2>
+<a href="screenshots/0120.png"><img loading="lazy" src="screenshots/0120.png" alt="Party assembles in passage"></a>
+<p>New ruins exploration &gt; act --fast wait:200</p><small>Build 0.1.10</small><p></p></article>
+<article id="s121">
+<small>#121 · New ruins exploration</small><h2>Field story dialogue</h2>
+<a href="screenshots/0121.png"><img loading="lazy" src="screenshots/0121.png" alt="Field story dialogue"></a>
+<p>New ruins exploration &gt; act --fast wait:210</p><small>Build 0.1.10</small><p></p></article>
+<article id="s122">
+<small>#122 · New ruins exploration</small><h2>Dark-room dialogue</h2>
+<a href="screenshots/0122.png"><img loading="lazy" src="screenshots/0122.png" alt="Dark-room dialogue"></a>
+<p>New ruins exploration &gt; act --fast wait:500</p><small>Build 0.1.10</small><p></p></article>
+<article id="s123">
+<small>#123 · New ruins exploration</small><h2>Aria lights passage, gains 500 EXP</h2>
+<a href="screenshots/0123.png"><img loading="lazy" src="screenshots/0123.png" alt="Aria lights passage, gains 500 EXP"></a>
+<p>New ruins exploration &gt; act --fast wait:350</p><small>Build 0.1.10</small><p></p></article>
+<article id="s124">
+<small>#124 · New ruins exploration</small><h2>Chest across a gap</h2>
+<a href="screenshots/0124.png"><img loading="lazy" src="screenshots/0124.png" alt="Chest across a gap"></a>
+<p>New ruins exploration &gt; act down:200 circle:70 wait:840</p><small>Build 0.1.10</small><p></p></article>
+<article id="s125">
+<small>#125 · New ruins exploration</small><h2>Chest identified from opposite ledge</h2>
+<a href="screenshots/0125.png"><img loading="lazy" src="screenshots/0125.png" alt="Chest identified from opposite ledge"></a>
+<p>New ruins exploration &gt; act wait:830</p><small>Build 0.1.10</small><p></p></article>
+<article id="s126">
+<small>#126 · New ruins exploration</small><h2>Inventory recheck with Aria&#x27;s light active</h2>
+<a href="screenshots/0126.png"><img loading="lazy" src="screenshots/0126.png" alt="Inventory recheck with Aria&#x27;s light active"></a>
+<p>New ruins exploration &gt; act circle:72 wait:240 triangle:76 wait:360</p><small>Build 0.1.10</small><p></p></article>
+</main></body></html>

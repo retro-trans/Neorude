@@ -1,0 +1,314 @@
+Settings preview start --debug --wait 100 "work/output/Neorude EN 0.1.16.cue"
+Settings preview act --fast wait:2470
+Settings preview act --fast wait:1100
+Settings preview act --fast wait:488
+Settings preview act triangle:70 wait:340
+Settings preview act up:266 circle:70 wait:710
+Settings preview act --fast wait:145
+Settings preview act down:889 circle:85 wait:240
+Settings preview act up:440 right:580 circle:75 wait:240
+Settings preview stop
+Boot start --debug --wait 100 "work/output/Neorude EN 0.1.17.cue"
+Boot act --fast wait:200
+Boot act --fast wait:145
+Boot act --fast wait:220
+Boot act --fast wait:100
+Boot act --fast wait:200
+Boot act --fast wait:250
+Boot act --fast wait:440
+Boot act --fast wait:430
+Boot act --fast wait:1450
+Boot act --fast wait:1000
+Boot act --fast wait:2500
+Training act --fast start:80 wait:750
+Training act --fast start:150 wait:1300
+Training act start:370 wait:600
+Training act --fast start:450 wait:2100
+Training act --fast wait:120
+Training act --fast wait:200
+Training act --fast wait:280
+Menus save 7
+Menus act start:80 wait:240
+Menus act start:70 wait:160 triangle:70 wait:370
+Menus act up:267 circle:77 wait:520
+Menus act --fast wait:260
+Menus act down:889 circle:75 wait:210
+Menus act up:441 right:582 circle:75 wait:210
+Menus act circle:75 left:1300 down:460
+Menus act circle:75 wait:330
+Menus act circle:80 wait:290 right:1250 circle:75 wait:250
+Menus act left:1250 circle:75 wait:250
+Menus act --fast wait:300
+Menus act --fast wait:650
+Slimes load 7
+Slimes act left:637 down:470 circle:73 wait:810
+Slimes act up:753 circle:60 wait:640
+Slimes act right:84 up:100 circle:74 wait:990
+Slimes act --fast wait:85
+Slimes act --fast wait:130
+Slimes act --fast wait:260
+Slimes act right:500 down:980 circle:80 wait:870
+Slimes act --fast wait:155
+Loss branch save 8
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Loss branch act triangle:65 wait:230 r1:75 wait:140 triangle:70 wait:130 r1:80 wait:140 triangle:70 wait:130
+Loss branch act --fast wait:230
+Loss branch act --fast wait:110
+Loss branch act --fast wait:110
+Loss branch act --fast wait:160
+Loss branch act --fast wait:310
+Loss branch act --fast wait:650
+Card act circle:100 wait:620
+Card act --fast wait:400
+Card act circle:100 wait:370
+Card act --fast wait:360
+Card stop
+Final boot start --debug --wait 100 "work/output/Neorude EN 0.1.18.cue"
+Final boot act --fast --repeat 5 start:90 wait:200
+Stage 1 act --fast wait:600
+Stage 1 act triangle:80 wait:320
+Stage 1 act up:267 circle:77 wait:1150
+Stage 1 act --fast wait:200
+Stage 1 act down:889 circle:75 wait:210
+Stage 1 act left:690 circle:75 wait:500
+Stage 1 act --fast wait:450
+Stage 1 act triangle:65 wait:180 up:164 circle:70 wait:1030
+Stage 1 act right:180 up:620 circle:70 wait:1090
+Stage 1 act --fast wait:250
+Stage 1 act up:247 circle:85 wait:770
+Stage 1 act --fast wait:480
+Stage 1 act right:460 down:985 circle:80 wait:1050
+Stage 1 act right:460 down:985 circle:80 wait:1050
+Stage 1 act --fast wait:130
+Stage 1 act --fast wait:130
+Stage 1 act --fast wait:235
+Title retrial save 8
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Title retrial act triangle:65 wait:230 r1:75 wait:140 triangle:70 wait:130 r1:80 wait:140 triangle:70 wait:130
+Title retrial act --fast wait:300
+Title retrial act --fast wait:135
+Title retrial act --fast wait:125
+Title retrial act --fast wait:190
+Title retrial act --fast wait:400
+Title retrial act --fast wait:165
+Title retrial act --fast wait:255
+Title retrial act --fast wait:680
+Title retrial act circle:80 wait:500
+Title retrial act --fast wait:350
+Title retrial act --fast wait:440
+Title retrial act --fast circle:50 wait:450
+Stage clear load 8
+Stage clear act --fast wait:650
+Stage clear act left:135 down:147 circle:80 wait:1140 square:75 wait:350
+Stage clear act square:80 wait:360
+Stage clear act square:80 wait:380
+Stage clear act square:80 wait:380
+Stage clear act square:80 wait:380
+Stage clear act circle:80 wait:1550 square:75 wait:340
+Stage clear act square:75 wait:340
+Stage clear act square:75 wait:340
+Stage clear act left:683 up:808 circle:85 wait:600
+Stage clear act --fast wait:190
+Stage clear act --fast wait:280
+Stage clear act --fast wait:240
+Stage clear act triangle:70 wait:250
+Stage clear act right:260 down:130 circle:70 wait:560
+Stage clear act --fast wait:94
+Stage clear act --fast wait:310
+Stage clear act r1:85 wait:300 circle:70 wait:850
+Stage clear act --fast wait:140
+Stage clear act --fast wait:73
+Stage clear act --fast wait:340
+Stage clear act --fast wait:390
+Stage clear act l1:75 wait:200 triangle:75 wait:300 square:75 wait:350
+Stage clear act square:75 wait:350
+Stage clear act square:75 wait:350
+Stage clear act down:480 circle:80 wait:1350
+Stage clear act circle:75 wait:1500
+Stage clear act square:75 wait:370
+Stage clear act right:515 down:330 circle:75 wait:1700
+Stage clear act circle:75 wait:1740
+Stage clear act square:75 wait:350
+Stage clear act circle:75 wait:1510 square:75 wait:420
+Stage clear act square:75 wait:400
+Stage clear act square:75 wait:380 square:75 wait:380
+Stage clear act square:75 wait:350 circle:85 wait:1850
+Stage clear act circle:80 wait:1850
+Stage clear act circle:80 wait:1850
+Stage clear act circle:80 wait:1850
+Stage clear act left:770 up:166 circle:80 wait:1600
+Stage clear act up:490 circle:90 wait:1650
+Stage clear act left:150 circle:80 wait:1520
+Stage clear act --fast wait:105
+Stage clear act right:920 down:500 circle:80 wait:1530
+Stage clear act left:630 down:210 circle:80 wait:1830
+Stage clear act right:1720 up:195 circle:80 wait:1850
+Stage clear act left:1700 down:155 circle:85 wait:1700
+Stage clear act --fast wait:145
+Stage clear act left:500 down:210 circle:85 wait:1600
+Stage clear act circle:75 wait:1800
+Stage clear act square:75 wait:300
+Stage clear act square:75 wait:300
+Stage clear act square:75 wait:300
+Stage clear act up:834 circle:75 wait:1700
+Stage clear act down:775 circle:75 wait:1600
+Stage clear act right:1780 circle:100 wait:1750
+Stage clear act circle:80 wait:1750
+Stage clear act left:275 up:840 circle:70 wait:1460
+Stage clear act --fast wait:100
+Stage clear act --fast wait:260
+Corridor act left:850 down:690 circle:75 wait:1650 square:75 wait:350
+Corridor act square:75 wait:350
+Corridor act right:436 down:160 circle:75 wait:1800 square:75 wait:400
+Corridor act circle:80 wait:1900
+Corridor act up:830 left:240 circle:80 wait:2000
+Corridor act --fast wait:140
+Corridor act square:75 wait:320
+Corridor act square:75 wait:320
+Statue room act left:385 down:93 circle:75 wait:1850
+Statue room act --fast wait:208
+Statue room act --fast wait:170
+Statue room act right:212 circle:80 wait:1800
+Statue room act --fast wait:140
+Statue room act right:220 circle:80 wait:1900
+Statue room act --fast wait:160
+Statue room act right:222 circle:80 wait:1890
+Statue room act --fast wait:200
+Statue room act --fast wait:850
+Statue room act left:75 circle:83 wait:1670
+Statue room act --fast wait:320
+Statue room act --fast wait:470
+Statue room act right:236 circle:85 wait:1380
+Statue room act --fast wait:220
+Statue room act --fast wait:120
+Statue room act --fast wait:155
+Statue room act --fast wait:122
+Statue room act --fast wait:180
+Statue room act --fast wait:260
+Statue room act --fast wait:260
+Statue room act --fast wait:300
+Statue room act --fast wait:620
+Statue room act --fast wait:670
+Statue room act right:640 down:154 circle:80 wait:1200
+Statue room act --fast wait:440
+Crystal save 10
+Crystal act left:875 down:292 circle:80 wait:1450
+Crystal act --fast wait:220
+Crystal act --fast wait:405
+Crystal act --fast wait:430
+Rimfire act --fast wait:250
+Rimfire act --fast wait:470
+Rimfire act --fast wait:655
+Rimfire act --fast wait:320
+Rimfire act --fast wait:340
+Rimfire act --fast wait:370
+Boss retry load 10
+Boss retry act left:874 down:284 circle:90 wait:800
+Boss retry act --fast wait:810
+Boss retry act --fast wait:645
+Boss retry save 9
+Boss retry act --fast --repeat 7 cross:50 wait:60
+After battle act --fast wait:370
+After battle act --fast wait:340
+After battle act --fast wait:610
+After battle act --fast wait:490
+After battle act --fast wait:950
+After battle act --fast wait:450
+Movie act --fast wait:100
+Movie act --fast wait:114
+Movie act --fast wait:120
+Movie act --fast wait:82
+Movie act --fast wait:125
+Movie act --fast wait:155
+Movie act --fast wait:165
+Movie act --fast wait:305
+Movie act --fast wait:190
+Movie act --fast wait:300
+Movie act --fast wait:560
+Next ruins act --fast wait:280
+Next ruins act triangle:75 wait:300
+Next ruins stop
+Movie replay start --debug --wait 100 "work/output/Neorude EN 0.1.19.cue"
+Movie replay act --fast wait:195
+Movie replay debug read 0x800c0fcc 8 = 4e525f4f50314100, write 4e525f4f50324100
+Movie replay act --fast wait:355
+Movie replay act --fast wait:315
+Movie replay act --fast wait:430
+Movie replay act --fast wait:320
+Movie replay act --fast wait:660
+Movie replay act --fast wait:490
+Movie replay act --fast wait:555
+Movie replay act --fast wait:635
+Movie replay act --fast wait:475
+Movie replay act --fast wait:115
+Movie replay act --fast wait:85
+Movie replay act --fast wait:145
+Movie replay act --fast wait:86
+Movie replay act --fast wait:177
+Movie replay act --fast wait:45
+Movie replay act --fast wait:44
+Movie replay act --fast wait:440
+Movie replay reset
+Final field check act --fast --repeat 6 start:80 wait:240
+Final field check act --fast start:75 wait:1500
+Final field check act --fast wait:1110
+Final field check act --fast wait:1490
+Final field check act --fast wait:600
+Final field check act --fast circle:60 wait:900
+Final field check act --fast --repeat 4 circle:50 wait:285
+Final field check act --fast wait:1290
+Final field check act triangle:85 wait:380
+Final field check act up:267 circle:80 wait:1060
+Final field check act --fast wait:550
+Final field check act down:885 circle:75 wait:240
+Final field check act left:700 circle:75 wait:400
+Final field check act --fast wait:790
+Final field check act triangle:70 wait:140 up:161 circle:80 wait:1350 right:165 up:870 circle:80 wait:790
+Final field check act --fast wait:1050
+Final field check act right:460 down:965 circle:75 wait:1200
+Final field check act --fast wait:204
+Final field check act --fast wait:297
+Final field check act --fast wait:140
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Final field check act triangle:70 wait:260 r1:80 wait:140 triangle:75 wait:160 r1:75 wait:130 triangle:75 wait:130
+Final field check act --fast wait:650
+Final field check act --fast wait:680
+Final field check act left:592 down:190 circle:80 wait:1520
+Final field check reset
+Final field check act --fast --repeat 6 start:75 wait:310
+Final field check act --fast start:50 wait:790
+Final field check act left:637 down:470 circle:73 wait:1140 up:846 right:109 circle:80 wait:1000
+Final field check act --fast wait:780
+Final field check act right:465 down:936 circle:80 wait:1680
+Final field check act --fast wait:220
+Set 801ccfc4 to 1
+Set 801cd0c4 to 1
+Set 801cd1c4 to 1
+Final field check act triangle:65 wait:230 r1:75 wait:140 triangle:70 wait:130 r1:80 wait:140 triangle:70 wait:130
+Final field check act --fast wait:710
+Final field check act right:570 circle:80 wait:1510
+Final field check reset
+Final field check act --fast --repeat 5 start:60 wait:290
+Final field check act --fast wait:800
+Final field check act left:637 down:470 circle:73 wait:1140 up:846 right:109 circle:80 wait:1000
+Final field check act --fast wait:680
+Final field check act up:67 circle:90 wait:1430
+Final field check act --fast wait:1160
+Final field check act right:465 down:936 circle:80 wait:1950
+Final field check act --fast wait:107
+Set 801ccfc4 to 0
+Set 801cd0c4 to 0
+Set 801cd1c4 to 0
+Final field check act --fast wait:190
+Final field check act --fast wait:248
+Final field check act --fast wait:560
+Final field check act --fast wait:1140
+Set 801cd0c4 to 1
+Final field check act --fast wait:1330
+Final field check stop

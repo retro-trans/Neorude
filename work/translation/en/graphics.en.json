@@ -1,0 +1,11 @@
+{
+ "MOJI":{"0":"A blinding light enveloped us.\nThen I heard something.\nA faint engine hum.\nHard stone beneath my feet.\nWhere are we...?"},
+ "ENDING":{
+ "6":"Director\nPlanner\nArt Director\nCharacter Design\nLead Programmer\nScene Programming\nBattle Programming\nCharacter Art\nBackground Art\nProducer\nEquipment Demolition\nMusic\nSound Effects\nVoice Cast\nPublic Relations\nProduction",
+ "7":"Yunker Matai\nQuicksilver\nSanzenten\nChinpui\nKawada-san\nNagata-kun\nTakohai Ssu\nNage Hameeru\nScape Goat\nAlice De Alince\nSokushinbutsu\nBreath\nShigotonin\nTen Stick\nTsukumo   Hyakutaro\nTecno Soft"
+ },
+ "CARD":{
+ "2":["Choose a file to load","Slot","Which","","Save","Load","now?","Card is not formatted.","Format","in progress","Never","remove the card","Select","please.","Level","Cancel","Yes","No","card","complete","Memory","eject","missing.","failed.","Card","","Data","- choose a file","Scan","No","File","has no free","-","space."],
+ "3":"Level\nNo free space"
+ }
+}
